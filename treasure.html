@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TREASURE HUNTTT</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: bisque;
+        }
+
+        button {
+            width: 120px;
+            height: 120px;
+            margin: 20px;
+            font-size: 16px;
+            background-color: brown;
+            color: white;
+            border: none;
+        }
+
+        .win:focus {
+            background-color: yellow;
+            color: black;
+        }
+
+        .m {
+            display: none;
+            font-size: 20px;
+        }
+
+        .win:focus + .m {
+            display: block;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>fin the treasure</h1>
+    <p>click and if you are lucky u get gold:3</p>
+
+    <button>treasure 1</button>
+
+    <button class="win">treasure 2</button>
+    <div class="m">You found the treasure!</div>
+
+    <button>treasure 3</button>
+
+</body>
+</html>
